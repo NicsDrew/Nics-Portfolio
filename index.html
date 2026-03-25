@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link rel="icon" href="assets/img/favicon.ico">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body class="loading">
+
+    <!-- Preloader -->
+    <div id="pageLoader" class="page-loader" aria-hidden="true">
+        <div class="loader-card">
+            <div class="loader-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="navbar">
+            <ul id="primary-menu">
+                <li><a href="#hero" class="active"><i class="fas fa-home fa-2x"></i><span>Home</span></a></li>
+                <li><a href="#about"><i class="fas fa-user fa-2x"></i><span>About</span></a></li>
+                <li><a href="#resume"><i class="fas fa-file-alt fa-2x"></i><span>Resume</span></a></li>
+                <li><a href="#portfolio"><i class="fas fa-briefcase fa-2x"></i><span>Portfolio</span></a></li>
+                <li><a href="#contact"><i class="fas fa-envelope fa-2x"></i><span>Contact</span></a></li>
+                <li class="theme-toggle-item">
+                    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+                        <span class="theme-toggle-track" aria-hidden="true"></span>
+                        <span class="theme-toggle-thumb" aria-hidden="true">
+                            <i class="fas fa-moon icon-moon" aria-hidden="true"></i>
+                            <i class="far fa-sun icon-sun" aria-hidden="true"></i>
+                        </span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <canvas id="bg"></canvas>
+            <div class="section-inner">
+                 <div class="hero-content">
+                    <img src="assets/img/pfp.jpg" alt="Nwankwo Chinaemerem" class="hero-img">
+                    <div class="hero-text">
+                        <h1>Nwankwo Chinaemerem</h1>
+                        <p class="hero-subtext" aria-hidden="true">
+                            <span class="text-item">Designer</span>
+                            <span class="text-item">Developer</span>
+                            <span class="text-item">Freelancer</span>
+                        </p>
+                        <div class="hero-social">
+                            <a href="https://www.linkedin.com/in/nicsdrew" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://x.com/Nics_Drew" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                            <a href="https://instagram.com/_nics_drew_" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://wa.me/2349074440105" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About section  -->
+        <section id="about" class="about">
+            <div class="section-inner">
+                <div class="section-header fade-up">
+                    <h2>About</h2>
+                    <p>An overview of my journey in web design, the skills I've built and my current focus.</p>
+                </div>
+                <div class="about-content">
+                    <img src="assets/img/IMG_4901(blur).jpg" alt="Nics portrait" class="about-img fade-up">
+                    <div class="about-text fade-up">
+                        <h2>Frontend Developer</h2>
+                        <p>My journey in web design started at New Horizons, where I learned the fundamentals and built the discipline to turn ideas into real, polished websites. Since then I’ve focused on mastering HTML, CSS, and JavaScript while refining my eye for layout, typography, and responsive design.</p>
+                        <div class="about-list">
+                            <ul class="about-list-left">
+                                <li><i class="fas fa-chevron-right"></i> <strong>Birthday:</strong> 28 June 2007</li>
+                                <li><i class="fas fa-chevron-right"></i> <strong>Website:</strong> nicsfolio.netlify.app</li>
+                                <li><i class="fas fa-chevron-right"></i> <strong>Phone:</strong> +2349074440105</li>
+                                <li><i class="fas fa-chevron-right"></i> <strong>City:</strong> Ibadan, Nigeria</li>
+                            </ul>
+                            <ul class="about-list-right">
+                                <li><i class="fas fa-chevron-right"></i> <strong>Age:</strong> 19</li>
+                                <li><i class="fas fa-chevron-right"></i> <strong>Degree:</strong> B.Sc Statistics</li>
+                                <li><i class="fas fa-chevron-right"></i> <strong>Email:</strong> nicsdrew@outlook.com</li>
+                                <li><i class="fas fa-chevron-right"></i> <strong>Freelance:</strong> Available</li>  
+                            </ul>
+                        </div>
+                        <p>Today I design and build clean, responsive interfaces that feel modern and work smoothly on any device. I care about performance, accessibility, and user experience, and I keep growing by applying what I’ve learned to real projects and client work. At the same time, I’m working on becoming a full‑stack developer while still creating websites and sharpening my craft.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="section-inner">
+                <div class="section-header fade-up">
+                    <h2>Skills</h2>
+                    <p>Core technical competencies and proficiency levels across frontend technologies.</p>
+                </div>
+                <div class="skills-content fade-up">
+                    <div>
+                        <div class="progress">
+                            <div class="progress-text">
+                                <span>HTML</span>
+                                <span>100%</span>
+                            </div>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-text">
+                                <span>CSS</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-text">
+                                <span>JAVA SCRIPT</span>
+                                <span>65%</span>
+                            </div>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <div class="progress">
+                            <div class="progress-text">
+                                <span>PHP</span>
+                                <span>15%</span>
+                            </div>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" role="progressbar" aria-valuenow="15" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-text">
+                                <span>BOOTSTRAP</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-text">
+                                <span>SHOPIFY</span>
+                                <span>100%</span>
+                            </div>
+                            <div class="progress-bar-wrap">
+                                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="resume">
+            <div class="section-inner">
+                <div class="section-header fade-up">
+                    <h2>Resume</h2>
+                    <p>Professional background, education, and experience in frontend development.</p>
+                </div>
+                <div class="resume-content">
+                    <div class="resume-item fade-up">
+                        <h2 class="resume-title">Summary</h2>
+                        <div class="resume-details">
+                            <h3>Nwankwo Chinaemerem</h3>
+                            <p>Frontend developer with proven expertise in building responsive, high-performance web applications. Strong technical foundation combined with keen eye for design and user experience.</p>
+                            <ul>
+                                <li>Ibadan, Oyo State, Nigeria</li>
+                                <li>+2349074440105</li>
+                                <li>nicsdrew@outlook.com</li>
+                            </ul>
+                        </div>
+                        <h2 class="resume-title">Education</h2>
+                        <div class="resume-details">
+                            <h3>High School Diploma </h3>
+                            <h5>2017 - 2023</h5>
+                            <h4>Command Day Secondary School, Odogbo, Ibadan, Nigeria</h4>
+                            <p>Completed secondary education at a structured military school with emphasis on discipline and STEM subjects. Developed strong analytical and problem-solving skills.</p>
+                        </div>
+                        <div class="resume-details">
+                            <h3>Bachelor of Science in Statistics </h3>
+                            <h5>2024 - Present</h5>
+                            <h4>University of Ibadan, Nigeria</h4>
+                            <p>Pursuing Statistics degree at Nigeria's premier university. Combining statistical analysis with technical development skills to deliver data-informed web solutions.</p>
+                        </div>
+                    </div>
+
+                    <div class="resume-item fade-up">
+                        <h2 class="resume-title">Experience</h2>
+                        <div class="resume-details">
+                            <h3>Frontend Developer </h3>
+                            <h5>2023 - 2024</h5>
+                            <h4>New Horizons</h4>
+                            <p>I built my foundation in web design while learning at New Horizons, where I practiced real projects and refined the skills I use today.</p>
+                            <ul>
+                                <li>Learned to structure responsive layouts with HTML5 and CSS3.</li>
+                                <li>Built interactive UI behavior with JavaScript fundamentals.</li>
+                                <li>Practiced reusable components, spacing, and typography systems.</li>
+                                <li>Applied performance and accessibility basics for clean delivery.</li>
+                                <li>Completed guided projects that mirror real client work.</li>
+                            </ul>
+                        </div>
+                        <div class="resume-details">
+                            <h3>Freelance Web Developer </h3>
+                            <h5>2024 - Present</h5>
+                            <h4>Self-Employed</h4>
+                            <p>Deliver custom web solutions including frontend development, WordPress/Shopify implementations, and responsive website builds for diverse client needs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="section-inner">
+                <div class="section-header fade-up">
+                    <h2>Services</h2>
+                    <p>Professional web development services designed to elevate your digital presence.</p>
+                </div>
+                <div class="services-content">
+                    <div class="service-card fade-up">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Premium Websites</h3>
+                        <p>Responsive, device‑first layouts that stay consistent across all screen sizes.</p>
+                    </div>
+                    <div class="service-card fade-up">
+                        <i class="fas fa-code"></i>
+                        <h3>UI Systems</h3>
+                        <p>Consistent typography, spacing, and reusable components for a unified UI.</p>
+                    </div>
+                    <div class="service-card fade-up">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Launch-Ready Webpages</h3>
+                        <p>Clear hierarchy, focused messaging, and strong calls to action.</p>
+                    </div>
+                    <div class="service-card fade-up">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Speed SEO Credibility</h3>
+                        <p>Optimized performance, accessibility, and trusted technical foundations.</p>
+                    </div>
+                    <div class="service-card fade-up">
+                        <i class="fas fa-layer-group"></i>
+                        <h3>Component Libraries</h3>
+                        <p>Reusable UI modules that accelerate delivery and maintain consistency.</p>
+                    </div>
+                    <div class="service-card fade-up">
+                        <i class="fas fa-wand-magic-sparkles"></i>
+                        <h3>Interaction Polish</h3>
+                        <p>Refined micro‑interactions and motion for a premium experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section  -->
+        <section id="portfolio" class="portfolio">
+            <div class="section-inner">
+                <div class="section-header fade-up">
+                    <h2>Portfolio</h2>
+                    <p>Recent projects demonstrating technical expertise and design execution.</p>
+                </div>
+                <div class="portfolio-filters fade-up" role="group" aria-label="Portfolio filters">
+                    <button class="portfolio-filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button class="portfolio-filter" type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
+                    <button class="portfolio-filter" type="button" data-filter="shopify" aria-pressed="false">Shopify</button>
+                </div>
+                <div class="portfolio-content">
+                    <div class="portfolio-item fade-up" data-category="frontend">
+                        <a class="portfolio-link" href="https://car-website-self-two.vercel.app" target="_blank" rel="noopener">
+                            <img src="assets/img/Portfolio_img/Auto Cars.png" alt="Auto Cars preview">
+                            <span class="portfolio-btn">Visit Site</span>
+                        </a>
+                        <div class="portfolio-info">
+                            <button
+                                class="portfolio-title-btn"
+                                type="button"
+                                data-title="Auto Cars"
+                                data-summary="Auto Cars was the first website project I built while I was still learning at New Horizons. It helped me understand how real pages come together from structure to styling and interactions, and it gave me the confidence to keep building bigger ideas. It still represents where my frontend journey truly started."
+                                data-stack="HTML5, CSS3, JavaScript"
+                            >
+                                Auto Cars
+                            </button>
+                            <p>Modern automotive dealership platform with intuitive navigation, responsive design, and optimized inventory showcase across all devices.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item fade-up" data-category="frontend">
+                        <a class="portfolio-link" href="https://luxe-cuisine.netlify.app" target="_blank" rel="noopener">
+                            <img src="assets/img/Portfolio_img/Luxe Cuisine.png" alt="Luxe Cuisine Preview">
+                            <span class="portfolio-btn">Visit Site</span>
+                        </a>
+                        <div class="portfolio-info">
+                            <button
+                                class="portfolio-title-btn"
+                                type="button"
+                                data-title="Luxe Cuisine"
+                                data-summary="Luxe Cuisine was a major turning point for me. It was my first personal project built fully without tutor help, and it became the final project I submitted to collect my New Horizons certificate. I focused on refined layout, smooth motion, and a premium visual tone while making sure the whole experience stayed responsive and production-ready."
+                                data-stack="HTML5, CSS3, JavaScript"
+                            >
+                                Luxe Cuisine
+                            </button>
+                            <p>Premium restaurant website featuring sophisticated UI, smooth animations, and fully responsive design optimized for high-end dining experiences.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item fade-up" data-category="shopify">
+                        <a class="portfolio-link" href="https://elinor-jewel.myshopify.com" target="_blank" rel="noopener">
+                            <img src="assets/img/Portfolio_img/Elinor Jewels.png" alt="Elinor Jewels preview">
+                            <span class="portfolio-btn">Visit Site</span>
+                        </a>
+                        <div class="portfolio-info">
+                            <button
+                                class="portfolio-title-btn"
+                                type="button"
+                                data-title="Elinor Jewels"
+                                data-summary="After discovering Shopify through a friend, I used Elinor Jewels to explore how a premium storefront should feel from first glance to checkout. I leaned into clean product framing, calm visual rhythm, and polished interactions so the brand feels elegant while still being easy to shop across desktop and mobile."
+                                data-stack="Shopify, Liquid, CSS, JavaScript"
+                                data-password="NicsDrew"
+                            >
+                                Elinor Jewels
+                            </button>
+                            <p><span>Store password: NicsDrew</span></p>
+                            <p>Luxury shopify jewelry storefront with a clean product-first layout, polished brand styling, and smooth shopping flow built to feel premium on both desktop and mobile.</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item fade-up" data-category="shopify">
+                        <a class="portfolio-link" href="https://house-noire.myshopify.com" target="_blank" rel="noopener">
+                            <img src="assets/img/Portfolio_img/House Noir.png" alt="House Noir preview">
+                            <span class="portfolio-btn">Visit Site</span>
+                        </a>
+                        <div class="portfolio-info">
+                            <button
+                                class="portfolio-title-btn"
+                                type="button"
+                                data-title="House Noire"
+                                data-summary="House Noire was my first Shopify store website, and it marked the point where I translated my frontend skills into a full e-commerce experience. I went for a darker editorial streetwear mood, with stronger storytelling, bolder product presentation, and an immersive browsing flow that still stays smooth and responsive on any screen."
+                                data-stack="Shopify, Liquid, CSS, JavaScript"
+                                data-password="NicsDrew"
+                            >
+                                House Noire
+                            </button>
+                            <p><span>Store password: NicsDrew</span></p>
+                            <p>Aesthetic shopify streetwear e-commerce website with bold visual direction, dark editorial mood, and a responsive browsing experience tailored for fashion-forward shoppers.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="portfolioModal" class="portfolio-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="portfolioModalTitle">
+                    <div class="portfolio-modal-backdrop" data-modal-close="true"></div>
+                    <article class="portfolio-modal-card">
+                        <button id="portfolioModalClose" type="button" class="portfolio-modal-close" aria-label="Close project details">
+                            <i class="fas fa-times" aria-hidden="true"></i>
+                        </button>
+                        <h3 id="portfolioModalTitle">Project</h3>
+                        <p id="portfolioModalSummary"></p>
+                        <p><strong>Tech stack:</strong> <span id="portfolioModalStack"></span></p>
+                        <p id="portfolioModalPasswordWrap" hidden><strong>Store password:</strong> <span id="portfolioModalPassword"></span></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials">
+            <div class="section-inner">
+                <div class="section-header fade-up">
+                    <h2>Testimonials</h2>
+                    <p>What clients say about working with me.</p>
+                </div>
+                <div class="testimonials-content">
+                    <div id="testimonials-marquee" class="testimonials-marquee fade-up" aria-label="Client testimonials" >
+                        <div class="testimonials-track">
+                            <article class="testimonial-card">
+                                <p>"Clean, fast delivery with clear milestones and quick feedback loops. The site feels premium, loads fast, and stays polished across mobile, tablet, and desktop without any layout issues. Every detail mattered, and it shows in the final result."</p>
+                                <div class="stars" aria-label="5 star rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <h4>- Nics Drew</h4>
+                            </article>
+                            <article class="testimonial-card">
+                                <p>“Great UI polish and performance. The design feels premium, the transitions are subtle, and the pages are optimized for speed. Overall engagement improved right after launch.”</p>
+                                <div class="stars" aria-label="5 star rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <h4>- Daniel Okoro</h4>
+                            </article>
+                            <article class="testimonial-card">
+                                <p>“Great UI polish and performance. Animations are smooth, pages are responsive, and the layout keeps users focused. We saw better engagement and a noticeable lift in conversions.”</p>
+                                <div class="stars" aria-label="5 star rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                                </div>
+                                <h4>- Nadine Brooks</h4>
+                            </article>
+                            <article class="testimonial-card">
+                                <p>“The project moved quickly with a clear plan and consistent updates. The final site feels premium, stable, and optimized, and the mobile experience is genuinely smooth.”</p>
+                                <div class="stars" aria-label="5 star rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <h4>- Hassan Bello</h4>
+                            </article>
+                            <article class="testimonial-card">
+                                <p>"Excellent communication and strong attention to detail throughout the build. Every revision was handled quickly, and the final UI feels cohesive, modern, and easy to navigate. The user experience is intuitive and the performance is outstanding."</p>
+                                <div class="stars" aria-label="5 star rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <h4>- Marve Smith</h4>
+                            </article>
+                            <article class="testimonial-card">
+                                <p>“Outstanding communication and thoughtful execution from start to finish. Details like spacing, typography, and responsiveness were handled with care, and the results exceeded expectations.”</p>
+                                <div class="stars" aria-label="5 star rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                                </div>
+                                <h4>- Lucas Pereira</h4>
+                            </article>
+                            <article class="testimonial-card">
+                                <p>“Love how the UI is not confusing and it shows clearly your experience. Easy to navigate, with nice animations that makes it cool to look at also. Well done💜”</p>
+                                <div class="stars" aria-label="5 star rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <h4>- Ella Heart 💜</h4>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="testimonials-buttons fade-up">
+                        <button class="scroll-btn scroll-left" id="scrollLeft" aria-label="Scroll testimonials left">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="scroll-btn scroll-right" id="scrollRight" aria-label="Scroll testimonials right">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="testimonial-form-content fade-up">
+                        <h2>Leave a Review</h2>
+                        <form name="testimonial" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="testimonial-form">
+                            <input type="hidden" name="form-name" value="testimonial" />
+                            <p hidden>
+                                <label>Don't fill this out: <input name="bot-field" /></label>
+                            </p>
+                            <div class="input-row">
+                                <div class="input-box float-label">
+                                    <input id="testimonialName" type="text" name="name" class="form-box" placeholder=" " required>
+                                    <label for="testimonialName" class="form-label">Your Name</label>
+                                </div>
+                                <div class="input-box float-label">
+                                    <input id="testimonialEmail" type="email" name="email" class="form-box" placeholder=" ">
+                                    <label for="testimonialEmail" class="form-label">Your Email (optional)</label>
+                                </div>
+                            </div>
+                            <div class="input-box">
+                                <label for="rating" class="form-label">Rating</label>
+                                <select id="rating" name="rating" class="form-box" required>
+                                    <option value="" disabled selected>Select rating <i class="fas fa-chevron-down"></i></option>
+                                    <option value="5"><b>★★★★★</b> (5)</option>
+                                    <option value="4"><b>★★★★☆</b> (4)</option>
+                                    <option value="3"><b>★★★☆☆</b> (3)</option>
+                                    <option value="2"><b>★★☆☆☆</b> (2)</option>
+                                    <option value="1"><b>★☆☆☆☆</b> (1)</option>
+                                </select>
+                            </div>
+                            <div class="input-box float-label">
+                                <textarea id="testimonialMessage" name="message" class="form-box" placeholder=" " maxlength="300" required></textarea>
+                                <label for="testimonialMessage" class="form-label">Your Review</label>
+                                <small><span id="testimonialCharCount">0</span>/300 characters</small>
+                            </div>
+                            <div class="input-box-btn">
+                                <button type="submit" class="btn">Submit Review</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section  -->
+        <section id="contact" class="contact">
+            <div class="section-inner">
+                <div class="section-header fade-up">
+                    <h2>Contact</h2>
+                    <p>Available for freelance projects and full-time opportunities. Let's discuss your needs.</p>
+                </div>
+                <div class="contact-content fade-up">
+                    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-form fade-up">
+                        <input type="hidden" name="form-name" value="contact" />
+                        <p hidden>
+                            <label>Don't fill this out: <input name="bot-field" /></label>
+                        </p>
+                        <div class="input-row">
+                            <div class="input-box float-label">
+                                <input id="contactName" type="text" name="name" class="form-box" placeholder=" " required>
+                                <label for="contactName" class="form-label">Your Name</label>
+                            </div>
+                            <div class="input-box float-label">
+                                <input id="contactEmail" type="email" name="email" class="form-box" placeholder=" " required>
+                                <label for="contactEmail" class="form-label">Your Email</label>
+                            </div>
+                        </div>
+                        <div class="input-box float-label">
+                            <input id="contactSubject" type="text" name="subject" class="form-box" placeholder=" " required>
+                            <label for="contactSubject" class="form-label">Subject</label>
+                        </div>
+                        <div class="input-box float-label">
+                            <textarea id="contactMessage" name="message" rows="6" class="form-box" placeholder=" " maxlength="600" required></textarea>
+                            <label for="contactMessage" class="form-label">Message</label>
+                            <small><span id="contactCharCount">0</span>/600 characters</small>
+                        </div>
+                        <div class="input-box-btn">
+                            <button type="submit" class="btn">Send Message</button>
+                        </div>
+                    </form>
+
+                    <div class="contact-text">
+                        <div class="contact-info fade-up">
+                            <span><i class="fas fa-map-marker-alt"></i></span>
+                            <div>
+                                <h3>Address</h3>
+                                <p>University of Ibadan, Oyo State, Nigeria</p>
+                            </div>
+                        </div>
+                        <div class="contact-info fade-up">
+                            <span><i class="fas fa-phone"></i></span>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>+2349074440105</p>
+                            </div>
+                        </div>
+                        <div class="contact-info fade-up">
+                            <span><i class="fas fa-envelope"></i></span>
+                            <div>
+                                <h3>Email</h3>
+                                <p>nicsdrew@outlook.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="section-inner">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <h2>Nwankwo Chinaemerem</h2>
+                    <p>Frontend Developer & Designer</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/nicsdrew" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://x.com/Nics_Drew" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://instagram.com/_nics_drew_" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/2349074440105" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://github.com/NicsDrew" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+                <div class="footer-copyright">
+                    <p> Copyright &copy; 2026 Nwankwo Chinaemerem. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>
